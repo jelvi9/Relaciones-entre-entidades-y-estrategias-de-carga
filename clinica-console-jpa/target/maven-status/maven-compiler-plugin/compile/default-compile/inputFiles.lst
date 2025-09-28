@@ -1,0 +1,16 @@
+D:\clinica-console-jpa\src\main\java\com\example\clinica\dao\CitaDAO.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\dao\HistorialDAO.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\dao\MedicoDAO.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\dao\PacienteDAO.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\enums\Especialidad.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\enums\EstadoCita.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\Main.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\model\Cita.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\model\HistorialMedico.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\model\Medico.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\model\Paciente.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\service\CitaService.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\service\HistorialService.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\service\MedicoService.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\service\PacienteService.java
+D:\clinica-console-jpa\src\main\java\com\example\clinica\util\JPAUtil.java
